@@ -1,0 +1,6 @@
+{
+  "name": "Supply Chain Resilience Auditor",
+  "description": "A conversational diagnostic tool to assess and report on supply chain network resilience across six key domains.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
